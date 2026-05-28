@@ -1,6 +1,6 @@
 {
     "require": {
-        "symfony/yaml": "5.0.*",
+        "symfony/yaml": "5.4.*",
         "altorouter/altorouter": "2.0.*",
         "php-ds/php-ds": "1.2.*"
     },
